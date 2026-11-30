@@ -3,6 +3,15 @@
   "complete": true,
   "records": [
     {
+      "id": "rec1duVyjMEKu9urS",
+      "name": "Sofia Drizi",
+      "biosketch": "",
+      "position": "MSc Student",
+      "section": "active",
+      "startYear": 2026,
+      "endYear": 2026
+    },
+    {
       "id": "rec3IV8ylOqfnzTFr",
       "name": "Amalia Bogri",
       "biosketch": "I develop and implement methods for micro-scale metagenomics.",
@@ -241,9 +250,9 @@
       "section": "active",
       "startYear": 2026,
       "endYear": null,
-      "picture": "assets/images/people/airtable-recWKVXKdvrfejoBM-a63b4c4eb7ec.jpg",
-      "pictureWidth": 959,
-      "pictureHeight": 1264
+      "picture": "assets/images/people/airtable-recWKVXKdvrfejoBM-4910b3cf5c6e.jpg",
+      "pictureWidth": 853,
+      "pictureHeight": 737
     },
     {
       "id": "recWttt9r6rM8PV4X",
@@ -282,7 +291,7 @@
       "position": "MSc Student",
       "section": "active",
       "startYear": 2026,
-      "endYear": null
+      "endYear": 2026
     },
     {
       "id": "recZILg6gAr7FO769",
@@ -364,12 +373,15 @@
     },
     {
       "id": "recmza9hlCDRkgDuZ",
-      "name": "Irene Martinez",
+      "name": "Irene Martínez García",
       "biosketch": "",
       "position": "PhD Student",
       "section": "active",
       "startYear": 2026,
-      "endYear": null
+      "endYear": null,
+      "picture": "assets/images/people/airtable-recmza9hlCDRkgDuZ-e7f76b5659bb.jpg",
+      "pictureWidth": 1200,
+      "pictureHeight": 1600
     },
     {
       "id": "recn8ogrJhIGXPBcy",
